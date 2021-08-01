@@ -4,4 +4,4 @@ Here is a test for draw.io diagrams on Git!
 
 
 ***
-![My diagram](test.svg)
+![TEts](test.svg)
